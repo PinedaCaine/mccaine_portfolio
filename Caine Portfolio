@@ -1,0 +1,200 @@
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+import { Linkedin, ExternalLink, Download, Mail, MapPin } from "lucide-react";
+
+const Index = () => {
+  return (
+    <div className="min-h-screen bg-background">
+      {/* Hero Section */}
+      <section className="relative overflow-hidden bg-gradient-to-br from-primary/10 via-background to-accent/5">
+        <div className="container mx-auto px-4 py-20 md:py-32">
+          <div className="flex flex-col md:flex-row items-center gap-12">
+            {/* Profile Image */}
+            <div className="relative">
+              <div className="w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-primary/20 shadow-2xl">
+                <img
+                  src="https://grazia-prod.oss-ap-southeast-1.aliyuncs.com/resources/uid_100014386/d74b.png"
+                  alt="Genesis Mc Caine Pineda"
+                  className="w-full h-full object-cover"
+                  crossOrigin="anonymous"
+                />
+              </div>
+              <div className="absolute -bottom-4 -right-4 w-24 h-24 bg-primary/10 rounded-full blur-2xl"></div>
+            </div>
+
+            {/* Hero Content */}
+            <div className="flex-1 text-center md:text-left">
+              <h1 className="text-4xl md:text-6xl font-bold text-foreground mb-4">
+                Genesis Mc Caine Pineda
+              </h1>
+              <p className="text-xl md:text-2xl text-muted-foreground mb-6">
+                I.T Support | Network Administration
+              </p>
+              <div className="flex flex-wrap gap-3 justify-center md:justify-start mb-8">
+                <div className="flex items-center gap-2 text-muted-foreground">
+                  <Mail className="w-4 h-4" />
+                  <span className="text-sm">Pinedacaine0@gmail.com</span>
+                </div>
+              </div>
+              
+              {/* CTA Buttons */}
+              <div className="flex flex-wrap gap-4 justify-center md:justify-start">
+                <Button size="lg" asChild>
+                  <a
+                    href="https://cainepineda.jobs180.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="gap-2"
+                  >
+                    <ExternalLink className="w-4 h-4" />
+                    View Jobs180 Profile
+                  </a>
+                </Button>
+                <Button size="lg" variant="outline" asChild>
+                  <a
+                    href="https://www.linkedin.com/in/caine-pineda-132292397"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="gap-2"
+                  >
+                    <Linkedin className="w-4 h-4" />
+                    LinkedIn
+                  </a>
+                </Button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* About Section */}
+      <section className="py-20 bg-muted/30">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">
+            About Me
+          </h2>
+          <Card className="max-w-4xl mx-auto">
+            <CardContent className="p-8">
+              <p className="text-lg text-muted-foreground leading-relaxed">
+                My name is Genesis Mc Caine Pineda. I am a Bachelor's degree holder in Information Technology from Holy Angel University, major in Network Administration. I am hardworking, willing to learn, and passionate about networking and IT support. I want to improve my technical skills and help the company solve IT problems efficiently.
+              </p>
+            </CardContent>
+          </Card>
+        </div>
+      </section>
+
+      {/* Resume Section */}
+      <section className="py-20">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">
+            Resume
+          </h2>
+          <div className="max-w-4xl mx-auto">
+            <Card>
+              <CardContent className="p-8">
+                <div className="flex flex-col items-center gap-6">
+                  <div className="w-full bg-muted/50 rounded-lg border p-8">
+                    <div className="grid md:grid-cols-2 gap-6">
+                      <div>
+                        <h3 className="font-semibold text-lg mb-4 text-foreground">Work Experience</h3>
+                        <div className="space-y-3">
+                          <div>
+                            <p className="font-medium text-foreground">I.T Support Trainee</p>
+                            <p className="text-sm text-muted-foreground">Clark Outsourcing</p>
+                            <p className="text-sm text-muted-foreground">Nov 2025 - Present</p>
+                          </div>
+                        </div>
+                      </div>
+                      
+                      <div>
+                        <h3 className="font-semibold text-lg mb-4 text-foreground">Education</h3>
+                        <div className="space-y-3">
+                          <div>
+                            <p className="font-medium text-foreground">Bachelor's Degree in I.T</p>
+                            <p className="text-sm text-muted-foreground">Holy Angel University</p>
+                            <p className="text-sm text-muted-foreground">Major: Network Administration</p>
+                            <p className="text-sm text-muted-foreground">Graduated: April 2026</p>
+                          </div>
+                        </div>
+                      </div>
+                      
+                      <div>
+                        <h3 className="font-semibold text-lg mb-4 text-foreground">Skills</h3>
+                        <div className="flex flex-wrap gap-2">
+                          <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Cisco Packet Tracer</span>
+                          <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Wireshark</span>
+                          <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Python</span>
+                          <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Basic Linux</span>
+                          <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Visual Studio Code</span>
+                        </div>
+                      </div>
+                      
+                      <div>
+                        <h3 className="font-semibold text-lg mb-4 text-foreground">Certifications</h3>
+                        <ul className="space-y-2 text-sm text-muted-foreground">
+                          <li>• Fortinet Certified Associate In Cybersecurity (2025)</li>
+                          <li>• CCNA Enterprise Networking Security And Automation (2025)</li>
+                          <li>• AWS Academy Graduate - Cloud Foundations (2025)</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <Button size="lg" className="gap-2" asChild>
+                    <a href="https://cainepineda.jobs180.com" target="_blank" rel="noopener noreferrer">
+                      <Download className="w-4 h-4" />
+                      View Full Resume
+                    </a>
+                  </Button>
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* Contact Section */}
+      <section className="py-20 bg-muted/30">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">
+            Let's Connect
+          </h2>
+          <div className="max-w-2xl mx-auto">
+            <div className="flex flex-wrap gap-4 justify-center">
+              <Button size="lg" variant="outline" asChild>
+                <a
+                  href="https://cainepineda.jobs180.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="gap-2"
+                >
+                  <ExternalLink className="w-5 h-5" />
+                  Jobs180
+                </a>
+              </Button>
+              <Button size="lg" variant="outline" asChild>
+                <a
+                  href="https://www.linkedin.com/in/caine-pineda-132292397"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="gap-2"
+                >
+                  <Linkedin className="w-5 h-5" />
+                  LinkedIn
+                </a>
+              </Button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="py-8 border-t">
+        <div className="container mx-auto px-4 text-center text-muted-foreground">
+          <p>&copy; 2026 Genesis Mc Caine Pineda. All rights reserved.</p>
+        </div>
+      </footer>
+    </div>
+  );
+};
+
+export default Index;
